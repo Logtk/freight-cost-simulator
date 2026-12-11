@@ -1,0 +1,8 @@
+# 改行コードの統一(2026-12-12)。リポジトリ内はLFで保存する。
+# Windows側のエディタがCRLFで保存しても、コミット時にLFへそろえる。
+* text=auto eol=lf
+
+# Windowsで直接実行するスクリプトは作業ツリーでCRLFにする
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
